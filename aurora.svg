@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title">
+  <title id="title">Whisper · Tomorrow everything will be fine.</title>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="280" rx="22"/></clipPath>
+    <linearGradient id="sky" x2="1" y2="0.25">
+      <stop stop-color="#0c1736"/><stop offset=".42" stop-color="#20265c"/><stop offset=".75" stop-color="#494395"/><stop offset="1" stop-color="#1a2959"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#52e0d2" stop-opacity="0"/><stop offset=".67" stop-color="#62efd6" stop-opacity=".42"/><stop offset="1" stop-color="#91ffe1"/>
+    </linearGradient>
+    <linearGradient id="violet" x2="0.25" y2="1">
+      <stop stop-color="#9f69ff" stop-opacity="0"/><stop offset="1" stop-color="#dd9aff" stop-opacity=".8"/>
+    </linearGradient>
+    <radialGradient id="dawn">
+      <stop stop-color="#ffd2bb"/><stop offset=".45" stop-color="#ed9dc8" stop-opacity=".6"/><stop offset="1" stop-color="#bf84ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x2="1" y2="0">
+      <stop stop-color="#0d1836"/><stop offset=".5" stop-color="#283874"/><stop offset=".72" stop-color="#b489cc"/><stop offset="1" stop-color="#213265"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="11"/></filter>
+    <path id="tree" d="M0 0l-5 16 3-1-6 12 4-1-7 14 4-1-7 14h28L7 39l4 1-7-14 4 1-6-12 3 1Z"/>
+    <path id="star" d="M0-8Q1-1 7 0 1 1 0 8-1 1-7 0-1-1 0-8"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#sky)"/>
+    <ellipse cx="867" cy="226" rx="465" ry="175" fill="url(#dawn)"/>
+    <g filter="url(#blur)">
+      <path fill="url(#violet)" d="M225-90H980C704 165 671 3 389 68Q335 79 225-90"/>
+      <path fill="url(#light)" d="M360-125H1120C844 25 984 98 698 79Q533 67 478 165C498 82 548 71 360-125"/>
+      <path fill="url(#light)" d="M928-130H1350V39Q1097 7 1016 102T754 145C969 159 1018 43 928-130"/>
+    </g>
+    <path fill="url(#light)" opacity=".44" d="M540-60H1030C838 83 901 80 700 74Q542 63 488 155Q548 66 540-60"/>
+    <g fill="#e5fcff">
+      <path stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".7" d="M41 68h0M135 35h0M224 52h0M321 29h0M454 88h0M399 207h0M594 32h0M652 115h0M540 130h0M732 41h0M872 60h0M922 103h0M980 26h0M1033 55h0M1165 87h0M1094 105h0M49 173h0M149 212h0M693 96h0M772 122h0M1107 30h0"/>
+      <use xlink:href="#star" x="394" y="69"/><use xlink:href="#star" x="1022" y="94"/><use xlink:href="#star" x="705" y="135"/>
+      <g transform="translate(556 46) scale(.65)"><use xlink:href="#star"/></g>
+      <path d="M839 42a32 32 0 1 0 35 47 36 36 0 0 1-35-47" fill="#fff4df"/>
+    </g>
+    <path fill="#525397" d="M353 229l248-66 40 12 77-25 25 5 43-18 59 39 58-14 55 26 105-60 137 54v60H353Z"/>
+    <path fill="#363e7a" d="M391 237l161-50 52 5 81-30 61 29 36-8 58 23 99-29 30 5 69-50 34 11 55-34 73 40v101Z"/>
+    <path fill="#222d5d" d="M0 181l53 21 39-5 132 38 255-37 44 9 56-9 100 14 71-9 69 25 104-18 84-24 57-27 35 3 101-39v131H0Z"/>
+    <path fill="url(#water)" d="M0 226H1200V280H0Z"/>
+    <path fill="none" stroke="#f6d2ed" stroke-width="2" stroke-linecap="round" opacity=".66" d="M785 228h113m-67 5h32m11 1h38m-105 6h52m17 3h9m-54 6h46m-81 4h24m26 5h64m-89 9h46m-187-30h48m-80 8h61m226-14h45"/>
+    <g fill="#101c40">
+      <path d="M0 196Q91 238 265 223T549 228L745 268 634 280H0ZM1200 180l-227 42-59 18 286 14Z"/>
+      <use xlink:href="#tree" x="556" y="185"/><use xlink:href="#tree" x="594" y="199"/>
+      <use xlink:href="#tree" x="1032" y="164"/><use xlink:href="#tree" x="1054" y="175"/>
+      <use xlink:href="#tree" transform="translate(1104 132) scale(1.55)"/>
+      <use xlink:href="#tree" transform="translate(1167 92) scale(2)"/>
+    </g>
+    <g fill="#09142e">
+      <path d="M0 220l110 10 91 17 132-6 265 39H0ZM1200 205l-98 21-49 26-155 28h302Z"/>
+      <use xlink:href="#tree" transform="translate(1139 147) scale(1.9)"/>
+      <use xlink:href="#tree" transform="translate(1193 91) scale(2.6)"/>
+      <use xlink:href="#tree" transform="translate(1081 182) scale(1.5)"/>
+      <use xlink:href="#tree" transform="translate(1037 215)"/>
+      <use xlink:href="#tree" transform="translate(22 149) scale(1.7)"/>
+    </g>
+    <text x="87" y="133" fill="#fff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-3">Whisper<tspan fill="#87f4de">.</tspan></text>
+    <text x="92" y="182" fill="#dae4ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28">Tomorrow everything will be fine.</text>
+  </g>
+</svg>
